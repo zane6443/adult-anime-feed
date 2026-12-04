@@ -1,6 +1,6 @@
-Updated: 2026-12-04T07:51:30.798689+00:00
-Items: 10
-Items with unique/useful images: 10
+Updated: 2026-12-04T20:44:22.409662+00:00
+Items: 9
+Items with unique/useful images: 9
 Repeated default images removed: 0
 
 Source errors:
