@@ -1,8 +1,7 @@
-Updated: 2026-12-24T22:48:15.194396+00:00
+Updated: 2026-12-25T05:53:36.655465+00:00
 Items: 11
 Items with unique/useful images: 11
 Repeated default images removed: 0
 
 Source errors:
-- Pink Pineapple: HTTPError: 403 Client Error: Forbidden for url: https://www.pinkpineapple.co.jp/
-- PoRO: HTTPError: 403 Client Error: Forbidden for url: https://www.poro.cc/
+- PoRO: ConnectionError: HTTPSConnectionPool(host='www.poro.cc', port=443): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host='www.poro.cc', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
