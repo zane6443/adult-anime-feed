@@ -1,7 +1,8 @@
-Updated: 2026-12-29T01:48:58.417573+00:00
+Updated: 2026-12-29T14:56:03.747236+00:00
 Items: 11
 Items with unique/useful images: 11
 Repeated default images removed: 0
 
 Source errors:
+- Pink Pineapple: HTTPError: 403 Client Error: Forbidden for url: https://www.pinkpineapple.co.jp/
 - PoRO: HTTPError: 403 Client Error: Forbidden for url: https://www.poro.cc/
